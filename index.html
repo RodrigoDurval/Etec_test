@@ -1,0 +1,69 @@
+    <!DOCTYPE html>
+    <html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sistema de Cadastro</title>
+        <link rel="stylesheet" href="CSS/css/bootstrap.css">
+    </head>
+
+    <body>
+
+        <!-- Cabeçalho -->
+        <header>
+            <h1>Sistema de Cadastro</h1>
+            <p>Cadastre e gerencie seus registros.</p>
+        </header>
+
+        <main>
+            
+
+            <!-- Formulário de cadastro -->
+            <section>
+                <h2>Novo Cadastro</h2>
+
+                <form id="formCadastro">
+
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome"
+                        placeholder="Digite seu nome">
+
+                    <label for="nascimento">Data de nascimento:</label>
+                    <input type="date" id="nascimento" name="nascimento">
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Digite seu e-mail">
+
+                    <button>Cadastrar</button>
+
+                </form>
+            </section>
+
+            <!-- Lista de cadastros -->
+            <section>
+                <h2>Registros cadastrados</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Data de nascimento</th>
+                            <th>E-mail</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaCadastros">
+
+                        <!-- Os registros aparecerão aqui -->
+
+                    </tbody>
+                </table>
+
+            </section>
+
+        </main>
+
+    </body>
+    </html>
